@@ -4,6 +4,7 @@ configurable string foo = ?;
 configurable string bar = ?;
 configurable string baz = ?;
 configurable int a = ?;
+configurable int b = ?;
 
 
 
