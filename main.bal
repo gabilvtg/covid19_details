@@ -17,7 +17,7 @@ service /covid/status on httpDefaultListener {
     resource function get total() returns error|json|http:InternalServerError {
         do {
             io:println(a);
-            return a;
+            return a+b;
         } on fail error err {
             return error("Not implemented", err);
         }
